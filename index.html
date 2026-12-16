@@ -413,6 +413,74 @@
   .check-result.show { display: block; }
   .check-result strong { color: #E8C57B; }
 
+  /* Inquiry Form */
+  .form-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+  }
+  .form-grid {
+    display: grid;
+    gap: 14px;
+  }
+  @media (min-width: 680px) {
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+  }
+  .field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .field input, .field select, .field textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+  }
+  .field textarea {
+    min-height: 110px;
+    resize: vertical;
+  }
+  .form-submit {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 12px;
+    background: #10243E;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  @media (prefers-color-scheme: dark) {
+    .form-submit { background: #D4AA5B; color: #0D141F; }
+  }
+  .form-done {
+    display: none;
+    margin-top: 12px;
+    padding: 14px;
+    border-radius: 12px;
+    background: rgba(30, 126, 72, 0.12);
+    border: 1px solid rgba(30, 126, 72, 0.35);
+    color: #166534;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .form-done.show { display: block; }
+
   /* FAQ */
   .faq-list {
     display: grid;
@@ -532,6 +600,7 @@
       <a href="#specialties">주요업무</a>
       <a href="#process">진행절차</a>
       <a href="#selfcheck">자가진단</a>
+      <a href="#inquiry">상담신청</a>
       <a href="columns/">보상칼럼</a>
     </nav>
     <a href="tel:010-7395-0603" class="top-cta">무료 상담 010-7395-0603</a>
@@ -545,9 +614,10 @@
       <h1>보험사의 기준이 아닌,<br><span>계약자의 정당한 권리</span>를 찾습니다.</h1>
       <p>정상손해사정은 보험금 부지급·삭감, 고지의무 분쟁, 후유장해 및 교통사고 합의금까지 약관과 의학·판례 근거를 바탕으로 정당하게 받아야 할 보험금을 끝까지 산정해 드립니다.</p>
       <div class="hero-actions">
-        <a href="tel:010-7395-0603" class="btn btn-gold">전화 무료 상담</a>
-        <a href="https://open.kakao.com/o/sI1itzih" class="btn btn-ghost">카카오톡 오픈채팅</a>
-        <a href="columns/" class="btn btn-ghost">보상 칼럼 보기</a>
+        <a href="#inquiry" class="btn btn-gold">무료 상담 신청</a>
+        <a href="tel:010-7395-0603" class="btn btn-ghost">전화 010-7395-0603</a>
+        <a href="https://open.kakao.com/o/sI1itzih" class="btn btn-ghost">카카오톡 상담</a>
+        <a href="columns/" class="btn btn-ghost">보상 칼럼</a>
       </div>
     </div>
 
@@ -632,6 +702,51 @@
       </div>
       <div class="check-result" id="checkResult">
         <strong>검토 권장 대상입니다.</strong> 선택한 사안은 약관 해석과 의학적 입증 자료에 따라 지급 결과가 크게 달라집니다. 서류 사진만 보내주셔도 1차 무료 검토가 가능합니다.
+      </div>
+    </div>
+  </section>
+
+  <section id="inquiry">
+    <div class="sec-head">
+      <div class="sec-kicker">FREE CONSULTATION</div>
+      <h2 class="sec-title">무료 1차 상담 신청</h2>
+      <p class="sec-desc">성함과 연락처, 분쟁 내용을 남겨 주시면 서류·약관 검토 후 빠르게 연락드리겠습니다.</p>
+    </div>
+    <div class="form-box">
+      <iframe name="gf_target" id="gf_target" style="display:none;"></iframe>
+      <form id="consultForm" action="https://docs.google.com/forms/d/e/1FAIpQLSebzrhk8FTsufHGngKX55jmJ56OMW9ZxhfUcgU5t5mDq4S8Zg/formResponse" method="POST" target="gf_target">
+        <div class="form-grid">
+          <div class="form-row-2">
+            <div class="field">
+              <label for="f_name">성함 *</label>
+              <input id="f_name" name="entry.1937657478" type="text" placeholder="홍길동" required>
+            </div>
+            <div class="field">
+              <label for="f_phone">연락처 (휴대폰) *</label>
+              <input id="f_phone" name="entry.1685403916" type="tel" placeholder="010-0000-0000" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f_cat">상담 분야 *</label>
+            <select id="f_cat" name="entry.1053530997" required>
+              <option value="진단비">진단비 (암 · 뇌 · 심장 등)</option>
+              <option value="교통사고 합의금">교통사고 합의금</option>
+              <option value="고지·통지의무">고지·통지의무 위반 분쟁</option>
+              <option value="후유장해">후유장해 보험금</option>
+              <option value="사망보험금">사망보험금</option>
+              <option value="근재보험 배상금">근재보험 · 산재 배상금</option>
+              <option value="기타">기타 보험 분쟁</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f_msg">문의 내용 (사고·진단 경위 및 보험사 안내 내용) *</label>
+            <textarea id="f_msg" name="entry.377170671" placeholder="예: 갑상선암 림프절 전이 진단을 받았는데 보험사에서 유사암만 지급한다고 합니다." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">무료 상담 신청하기</button>
+        </div>
+      </form>
+      <div class="form-done" id="formDone">
+        상담 신청이 정상 접수되었습니다. 내용 확인 후 빠르게 연락드리겠습니다.
       </div>
     </div>
   </section>
@@ -772,6 +887,17 @@
       btn.closest('.faq-item').classList.toggle('open');
     });
   });
+
+  const cForm = document.getElementById('consultForm');
+  const fDone = document.getElementById('formDone');
+  if (cForm) {
+    cForm.addEventListener('submit', () => {
+      setTimeout(() => {
+        fDone.classList.add('show');
+        cForm.reset();
+      }, 400);
+    });
+  }
 </script>
 </body>
 </html>
