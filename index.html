@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>정상손해사정 | 독립손해사정사 정상현</title>
+<meta name="description" content="정상손해사정(대표 정상현) - 인천 송도 독립손해사정사. 암·뇌·심장 진단비, 교통사고 합의금, 고지의무 위반, 후유장해, 사망보험금, 근재보험 배상금 전문 손해사정. 1차 무료 상담 010-7395-0603">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="정상손해사정 | 독립손해사정사 정상현">
+<meta property="og:description" content="보험사의 기준이 아닌 계약자의 정당한 권리를 찾습니다. 진단비·교통사고·고지의무·후유장해·사망·근재보험 무료 1차 서류 검토.">
+<meta property="og:url" content="https://jshpro77-cell.github.io/">
+<link rel="canonical" href="https://jshpro77-cell.github.io/">
+<style>
+  :root {
+    --bg: #F7F6F2;
+    --surface: #FFFFFF;
+    --surface-alt: #F0EEE8;
+    --navy: #10243E;
+    --navy-soft: #1D3759;
+    --gold: #B3873B;
+    --gold-bg: rgba(179, 135, 59, 0.11);
+    --text: #182230;
+    --muted: #5C6775;
+    --border: #E2DFD7;
+    --shadow: 0 6px 24px rgba(16, 36, 62, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0D141F;
+      --surface: #151F2E;
+      --surface-alt: #1B2738;
+      --navy: #E8EEF7;
+      --navy-soft: #9FB5D1;
+      --gold: #D4AA5B;
+      --gold-bg: rgba(212, 170, 91, 0.14);
+      --text: #E9EDF2;
+      --muted: #9BA7B6;
+      --border: #273549;
+      --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Top Bar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(247, 246, 242, 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  @media (prefers-color-scheme: dark) {
+    .topbar { background: rgba(13, 20, 31, 0.9); }
+  }
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 58px;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: -0.02em;
+  }
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: #10243E;
+    color: #D4AA5B;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .nav-links {
+    display: none;
+    gap: 20px;
+    font-size: 14px;
+  }
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .nav-links a:hover { color: var(--navy); }
+  @media (min-width: 720px) {
+    .nav-links { display: flex; }
+  }
+  .top-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: #10243E;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  @media (prefers-color-scheme: dark) {
+    .top-cta { background: #D4AA5B; color: #0D141F; }
+  }
+
+  /* Hero */
+  .hero {
+    padding: 40px 0 32px;
+  }
+  .hero-card {
+    background: #10243E;
+    color: #FFFFFF;
+    border-radius: 20px;
+    padding: 34px 26px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .hero-card::after {
+    content: "";
+    position: absolute;
+    right: -40px;
+    top: -40px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(212, 170, 91, 0.22), transparent 70%);
+    pointer-events: none;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(212, 170, 91, 0.16);
+    border: 1px solid rgba(212, 170, 91, 0.38);
+    color: #F0CE86;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-family: 'Hahmlet', Georgia, serif;
+    font-size: clamp(24px, 4.6vw, 34px);
+    line-height: 1.32;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 14px;
+    color: #FFFFFF;
+  }
+  .hero h1 span { color: #E8C57B; }
+  .hero p {
+    font-size: 15px;
+    color: #C7D3E3;
+    max-width: 620px;
+    margin-bottom: 24px;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.12s ease;
+  }
+  .btn:active { transform: scale(0.98); }
+  .btn-gold {
+    background: #D4AA5B;
+    color: #0F1D30;
+  }
+  .btn-ghost {
+    background: rgba(255, 255, 255, 0.11);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+  }
+
+  .trust-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .trust-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 12px;
+    text-align: center;
+  }
+  .trust-item strong {
+    display: block;
+    font-size: 15px;
+    color: var(--navy);
+    margin-bottom: 2px;
+  }
+  .trust-item span {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* Section */
+  section {
+    padding: 28px 0;
+  }
+  .sec-head {
+    margin-bottom: 18px;
+  }
+  .sec-kicker {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .sec-title {
+    font-family: 'Hahmlet', Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: -0.02em;
+  }
+  .sec-desc {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  /* Specialties */
+  .spec-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .spec-tab {
+    padding: 8px 13px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .spec-tab.active {
+    background: #10243E;
+    color: #FFFFFF;
+    border-color: #10243E;
+  }
+  @media (prefers-color-scheme: dark) {
+    .spec-tab.active { background: #D4AA5B; color: #0D141F; border-color: #D4AA5B; }
+  }
+
+  .spec-detail {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+  }
+  .spec-detail h3 {
+    font-size: 18px;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .spec-summary {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .spec-points {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+  }
+  .spec-points li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 14px;
+    background: var(--surface-alt);
+    padding: 10px 12px;
+    border-radius: 10px;
+  }
+  .spec-points li::before {
+    content: "✓";
+    color: var(--gold);
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  /* Process */
+  .process-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  @media (min-width: 680px) {
+    .process-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  .step-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px;
+  }
+  .step-num {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--gold);
+    background: var(--gold-bg);
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+  .step-card h3 {
+    font-size: 16px;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+  .step-card p {
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+
+  /* Self-Check */
+  .check-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+  }
+  .check-list {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 12px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    user-select: none;
+  }
+  .check-item input {
+    margin-top: 3px;
+    width: 17px;
+    height: 17px;
+    accent-color: #B3873B;
+    flex-shrink: 0;
+  }
+  .check-item.checked {
+    border-color: var(--gold);
+    background: var(--gold-bg);
+  }
+  .check-result {
+    display: none;
+    padding: 14px;
+    border-radius: 12px;
+    background: #10243E;
+    color: #FFFFFF;
+    font-size: 13.5px;
+  }
+  .check-result.show { display: block; }
+  .check-result strong { color: #E8C57B; }
+
+  /* FAQ */
+  .faq-list {
+    display: grid;
+    gap: 10px;
+  }
+  .faq-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .faq-q {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 15px 18px;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--navy);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-family: inherit;
+  }
+  .faq-a {
+    display: none;
+    padding: 0 18px 16px;
+    font-size: 13.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    padding-top: 12px;
+  }
+  .faq-item.open .faq-a { display: block; }
+
+  /* Footer */
+  footer {
+    margin-top: 20px;
+    padding: 24px 0 12px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .footer-grid {
+    display: grid;
+    gap: 8px;
+  }
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 8px;
+  }
+  .footer-links a {
+    color: var(--navy);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  /* Sticky Bottom Bar on Mobile */
+  .bottom-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 30;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    display: flex;
+    gap: 10px;
+  }
+  .bottom-bar a {
+    flex: 1;
+    text-align: center;
+    padding: 11px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .bar-call {
+    background: #10243E;
+    color: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    .bar-call { background: #D4AA5B; color: #0D141F; }
+  }
+  .bar-kakao {
+    background: #FEE500;
+    color: #191919;
+  }
+  @media (min-width: 720px) {
+    .bottom-bar { display: none; }
+    body { padding-bottom: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="#" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-2.5 6a3 3 0 0 0 5 0L5 7z"/><path d="M19 7l-2.5 6a3 3 0 0 0 5 0L19 7z"/><path d="M8 21h8"/>
+        </svg>
+      </span>
+      <span>정상손해사정</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#specialties">주요업무</a>
+      <a href="#process">진행절차</a>
+      <a href="#selfcheck">자가진단</a>
+      <a href="#faq">자주묻는질문</a>
+    </nav>
+    <a href="tel:010-7395-0603" class="top-cta">무료 상담 010-7395-0603</a>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="hero-card">
+      <div class="badge">독립손해사정사 · 계약자 측 보상 전담</div>
+      <h1>보험사의 기준이 아닌,<br><span>계약자의 정당한 권리</span>를 찾습니다.</h1>
+      <p>정상손해사정은 보험금 부지급·삭감, 고지의무 분쟁, 후유장해 및 교통사고 합의금까지 약관과 의학·판례 근거를 바탕으로 정당하게 받아야 할 보험금을 끝까지 산정해 드립니다.</p>
+      <div class="hero-actions">
+        <a href="tel:010-7395-0603" class="btn btn-gold">전화 무료 상담</a>
+        <a href="https://open.kakao.com/o/sI1itzih" class="btn btn-ghost">카카오톡 오픈채팅</a>
+        <a href="https://blog.naver.com/jshsonsa" class="btn btn-ghost">보상 사례 블로그</a>
+      </div>
+    </div>
+
+    <div class="trust-strip">
+      <div class="trust-item">
+        <strong>독립 손해사정</strong>
+        <span>보험사 비소속 · 고객 전담</span>
+      </div>
+      <div class="trust-item">
+        <strong>1차 서류 무료검토</strong>
+        <span>청구 가능성 사전 안내</span>
+      </div>
+      <div class="trust-item">
+        <strong>인천 송도 사무소</strong>
+        <span>방문 및 전국 비대면 상담</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="specialties">
+    <div class="sec-head">
+      <div class="sec-kicker">PRACTICE AREAS</div>
+      <h2 class="sec-title">6대 핵심 손해사정 분야</h2>
+      <p class="sec-desc">분쟁이 가장 잦은 6가지 영역을 선택해 핵심 쟁점을 확인해 보세요.</p>
+    </div>
+
+    <div class="spec-tabs" role="tablist">
+      <button class="spec-tab active" data-spec="0">진단비</button>
+      <button class="spec-tab" data-spec="1">교통사고 합의금</button>
+      <button class="spec-tab" data-spec="2">고지·통지의무</button>
+      <button class="spec-tab" data-spec="3">후유장해</button>
+      <button class="spec-tab" data-spec="4">사망보험금</button>
+      <button class="spec-tab" data-spec="5">근재보험 배상금</button>
+    </div>
+
+    <div class="spec-detail" id="specDetail"></div>
+  </section>
+
+  <section id="process">
+    <div class="sec-head">
+      <div class="sec-kicker">PROCESS</div>
+      <h2 class="sec-title">손해사정 진행 절차</h2>
+      <p class="sec-desc">처음 상담부터 최종 보험금 수령까지 체계적으로 진행합니다.</p>
+    </div>
+    <div class="process-grid">
+      <div class="step-card">
+        <span class="step-num">STEP 01</span>
+        <h3>무료 1차 상담 및 서류 검토</h3>
+        <p>가입 증권, 진단서, 보험사 안내문 등을 바탕으로 분쟁 쟁점과 수령 가능성을 먼저 판단합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 02</span>
+        <h3>약관·의무기록 정밀 분석</h3>
+        <p>가입 시기별 약관 문구, 병리·영상 기록, 금융감독원 분쟁조정 사례 및 판례를 대조합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 03</span>
+        <h3>손해사정서 작성 및 제출</h3>
+        <p>객관적 근거를 담은 손해사정서를 작성해 보험사에 공식 제출하고 부당한 삭감에 대응합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 04</span>
+        <h3>보험사 협의 및 보험금 수령</h3>
+        <p>보험사 심사 부서와 직접 협의하여 정당한 보험금이 지급될 때까지 끝까지 동행합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="selfcheck">
+    <div class="sec-head">
+      <div class="sec-kicker">SELF CHECK</div>
+      <h2 class="sec-title">혹시 이런 상황이신가요?</h2>
+      <p class="sec-desc">해당되는 항목이 하나라도 있다면 전문가 검토가 필요한 시점입니다.</p>
+    </div>
+    <div class="check-box">
+      <div class="check-list">
+        <label class="check-item"><input type="checkbox" class="sc-chk"><span>보험사에서 암·뇌·심장 진단비를 일반암이 아닌 소액암/경계성으로 삭감했다.</span></label>
+        <label class="check-item"><input type="checkbox" class="sc-chk"><span>고지의무 위반을 이유로 보험금 부지급 및 계약 해지 통보를 받았다.</span></label>
+        <label class="check-item"><input type="checkbox" class="sc-chk"><span>교통사고 후 치료 중인데 보험사에서 빠른 합의를 종용하고 있다.</span></label>
+        <label class="check-item"><input type="checkbox" class="sc-chk"><span>골절·수술·디스크 치료 후 후유장해 보험금 청구가 가능한지 모르겠다.</span></label>
+        <label class="check-item"><input type="checkbox" class="sc-chk"><span>산재 종결 후 회사나 근재보험에 추가 손해배상을 청구해야 한다.</span></label>
+      </div>
+      <div class="check-result" id="checkResult">
+        <strong>검토 권장 대상입니다.</strong> 선택한 사안은 약관 해석과 의학적 입증 자료에 따라 지급 결과가 크게 달라집니다. 서류 사진만 보내주셔도 1차 무료 검토가 가능합니다.
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="sec-head">
+      <div class="sec-kicker">FAQ</div>
+      <h2 class="sec-title">자주 묻는 질문</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q"><span>초기 상담이나 서류 검토 비용이 있나요?</span><span>+</span></button>
+        <div class="faq-a">1차 전화 상담 및 기본 서류 검토는 무료입니다. 사건 수임 여부와 수수료 기준은 진행 가능성을 확인한 뒤 투명하게 사전 안내해 드립니다.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>이미 보험사에서 부지급 통보를 받았는데도 가능할까요?</span><span>+</span></button>
+        <div class="faq-a">네. 보험사의 1차 거절 통보는 약관의 일부 해석이나 자의적 의료자문에 근거한 경우가 많습니다. 소멸시효(통상 3년) 내라면 재검토 및 이의제기가 가능합니다.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>방문 상담이나 비대면 의뢰도 가능한가요?</span><span>+</span></button>
+        <div class="faq-a">네. 인천 연수구 송도미래로 30 E동 802호 사무소 방문 상담뿐만 아니라 수도권·전국 어디서나 비대면 서류 전송으로 동일하게 진행해 드립니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div><strong>정상손해사정</strong> · 대표 정상현 · 사업자등록번호 271-26-02236</div>
+      <div>사업장 주소: (우 22119) 인천광역시 연수구 송도미래로 30 E동 802호</div>
+      <div>상담전화: 010-7395-0603 · 방문 및 전국 비대면 상담</div>
+      <div class="footer-links">
+        <a href="tel:010-7395-0603">전화 걸기</a>
+        <a href="https://open.kakao.com/o/sI1itzih">카카오톡 오픈채팅</a>
+        <a href="https://blog.naver.com/jshsonsa">네이버 블로그</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<div class="bottom-bar">
+  <a href="tel:010-7395-0603" class="bar-call">전화 무료상담</a>
+  <a href="https://open.kakao.com/o/sI1itzih" class="bar-kakao">카톡 상담</a>
+</div>
+
+<script>
+  const SPECS = [
+    {
+      title: "진단비 분쟁 (암 · 심뇌혈관 · 경계성종양)",
+      summary: "질병코드나 병리조직검사 해석 차이로 일반암·뇌졸중·허혈성심장질환 진단비가 거절되거나 삭감되는 사안을 다룹니다.",
+      points: [
+        "갑상선암 림프절 전이(C77)·대장점막내암(D01) 등 원발부위 기준 약관 정밀 대조",
+        "미세혈관협심증·오래된 심근경색(I25.2) 등 순환기 진단비 의학적 입증",
+        "가입 시기별 약관 문구 및 설명의무 위반 여부 검토"
+      ]
+    },
+    {
+      title: "교통사고 합의금 · 위자료 · 향후치료비",
+      summary: "보험사의 일방적인 약관 기준 제시로 적정 합의금을 놓치지 않도록 상해급수와 장해 여부를 반영해 산정합니다.",
+      points: [
+        "상해급수·입원 휴업손해·통원 교통비·향후치료비 항목별 누락 점검",
+        "골절·인대파열·수술 후유증에 대한 맥브라이드 후유장해 평가",
+        "가해자 측 과실비율 및 책임개시 기준에 따른 실익 계산"
+      ]
+    },
+    {
+      title: "고지의무 · 통지의무 위반 분쟁",
+      summary: "과거 건강검진이나 통원 이력을 이유로 보험사가 일방적으로 계약을 해지하고 보험금을 부지급할 때 대응합니다.",
+      points: [
+        "중요한 사항(서면 질문표) 해당 여부 및 고지의무 제척기간 도과 확인",
+        "과거 병력과 청구 질병 사이의 인과관계 유무 의학적 반박",
+        "모집인(설계사)의 고지방해 또는 안내 누락 여부 점검"
+      ]
+    },
+    {
+      title: "후유장해 보험금 평가",
+      summary: "치료가 끝난 뒤 남은 신체적 제한(운동각도·척추·관절·신경 장해 등)에 대해 적정 장해지급률을 산정합니다.",
+      points: [
+        "AMA 방식 및 맥브라이드 방식에 따른 객관적 장해진단 안내",
+        "한시장해 vs 영구장해 구분 및 보험사 의료자문 대응",
+        "재해·질병 후유장해 특약 누락 청구 발굴"
+      ]
+    },
+    {
+      title: "사망보험금 (상해사망 · 질병사망 · 재해사망)",
+      summary: "사고와 사망 사이의 인과관계 다툼이나 부검 미실시 등으로 상해·재해 사망보험금이 거절되는 분쟁을 해결합니다.",
+      points: [
+        "기왕증(기존 질환) 기여도 주장에 대한 의학적·법리적 반박",
+        "질병사망과 상해사망 간 외래성·급격성·우연성 입증",
+        "사망진단서·응급실 기록·수사기록 종합 분석"
+      ]
+    },
+    {
+      title: "근재보험 · 산재 초과 손해배상",
+      summary: "업무상 재해로 산재 보상을 받은 뒤에도 부족한 위자료·일실수입을 회사 또는 근재보험에 추가 청구합니다.",
+      points: [
+        "산재 종결 후 장해등급·개호비·향후치료비 등 초과 손해액 산정",
+        "사업주 안전배려의무 위반 및 과실상계 쟁점 정리",
+        "산재 휴업·장해급여 공제 후 실질 수령액 극대화"
+      ]
+    }
+  ];
+
+  const tabs = document.querySelectorAll('.spec-tab');
+  const detail = document.getElementById('specDetail');
+
+  function renderSpec(idx) {
+    const s = SPECS[idx];
+    detail.innerHTML = `
+      <h3>${s.title}</h3>
+      <p class="spec-summary">${s.summary}</p>
+      <ul class="spec-points">
+        ${s.points.map(p => `<li>${p}</li>`).join('')}
+      </ul>
+    `;
+  }
+  renderSpec(0);
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      renderSpec(Number(tab.dataset.spec));
+    });
+  });
+
+  const checks = document.querySelectorAll('.sc-chk');
+  const checkResult = document.getElementById('checkResult');
+  checks.forEach(chk => {
+    chk.addEventListener('change', () => {
+      chk.closest('.check-item').classList.toggle('checked', chk.checked);
+      const any = Array.from(checks).some(c => c.checked);
+      checkResult.classList.toggle('show', any);
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.closest('.faq-item').classList.toggle('open');
+    });
+  });
+</script>
+</body>
+</html>
