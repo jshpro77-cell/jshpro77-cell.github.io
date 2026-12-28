@@ -142,6 +142,60 @@
     .top-cta { background: #D4AA5B; color: #0D141F; }
   }
 
+  /* Blog Migration Notice */
+  .blog-notice {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    margin-top: 20px;
+    padding: 13px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--gold);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    font-size: 14px;
+    color: var(--text);
+  }
+  .blog-notice-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--gold-bg);
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    flex-shrink: 0;
+  }
+  .blog-notice-text {
+    flex: 1 1 220px;
+    margin: 0;
+    line-height: 1.5;
+  }
+  .blog-notice-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 13px;
+    border-radius: 8px;
+    background: var(--navy);
+    color: var(--surface);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  @media (max-width: 480px) {
+    .blog-notice { padding: 12px 14px; gap: 8px 10px; }
+    .blog-notice-text { flex-basis: 100%; order: 1; }
+    .blog-notice-link { order: 2; }
+  }
+
   /* Hero */
   .hero {
     padding: 40px 0 32px;
@@ -617,6 +671,12 @@
 </header>
 
 <main class="container">
+  <aside class="blog-notice" role="note" aria-label="블로그 이전 안내">
+    <span class="blog-notice-badge">안내</span>
+    <p class="blog-notice-text">공식 네이버 블로그가 새 주소(jshsonsa77)로 이전했습니다.</p>
+    <a class="blog-notice-link" href="https://blog.naver.com/jshsonsa77" target="_blank" rel="noopener">새 블로그 바로가기</a>
+  </aside>
+
   <section class="hero">
     <div class="hero-card">
       <div class="badge">독립손해사정사 · 계약자 측 보상 전담</div>
@@ -790,7 +850,7 @@
       <div class="footer-links">
         <a href="tel:010-7395-0603">전화 걸기</a>
         <a href="https://open.kakao.com/o/sI1itzih">카카오톡 오픈채팅</a>
-        <a href="https://blog.naver.com/jshsonsa">네이버 블로그</a>
+        <a href="https://blog.naver.com/jshsonsa77">네이버 블로그</a>
       </div>
     </div>
   </footer>
